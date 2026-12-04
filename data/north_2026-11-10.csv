@@ -1,0 +1,4 @@
+OrderID,Date,Branch,Product,Quantity,UnitPrice
+N101,2026-11-10,North,Laptop,2,40000
+N102,2026-11-10,North,Mouse,5,500
+N103,2026-11-10,North,Keyboard,3,1000

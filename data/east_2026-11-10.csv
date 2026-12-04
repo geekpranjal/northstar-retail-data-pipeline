@@ -1,0 +1,4 @@
+OrderID,Date,Branch,Product,Quantity,UnitPrice
+E101,2026-11-10,East,Keyboard,2,1000
+E102,2026-11-10,East,Monitor,1,12000
+E103,2026-11-10,East,Mouse,6,500

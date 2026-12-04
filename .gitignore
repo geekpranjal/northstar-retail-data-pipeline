@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets
+.env
+*.pem
+*.key
+.aws/
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+.DS_Store
+.ipynb_checkpoints/
+
+# Local processing state
+processed_manifest.json
+archive/
