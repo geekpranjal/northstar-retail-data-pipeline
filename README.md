@@ -275,3 +275,8 @@ Developed as an AWS Data Engineering portfolio project.
 ## Dashboard Preview
 
 ![Northstar Retail Dashboard](images/dashboard.png)
+## Dashboard Report (PDF)
+
+You can view or download the complete Northstar Retail Dashboard report here:
+
+[View Northstar Retail Dashboard PDF](reports/Northstar_Retail_Dashboard.pdf)
