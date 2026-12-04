@@ -72,10 +72,13 @@ IAM | CloudWatch | SNS | CloudTrail | Cron
 ## Project Structure
 
 ```text
-northstar-retail/
+northstar-retail-data-pipeline/
 │
 ├── data/
-│   └── Sample input CSV files
+│   ├── north_2026-11-10.csv
+│   ├── south_2026-11-10.csv
+│   ├── east_2026-11-10.csv
+│   └── invalid_test.csv
 │
 ├── scripts/
 │   ├── main.py
@@ -84,6 +87,12 @@ northstar-retail/
 │
 ├── output/
 │   └── branch_summary.csv
+│
+├── images/
+│   └── dashboard.png
+│
+├── reports/
+│   └── Northstar_Retail_Dashboard.pdf
 │
 ├── dashboard.py
 ├── requirements.txt
