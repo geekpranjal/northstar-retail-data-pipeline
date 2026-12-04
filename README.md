@@ -271,3 +271,7 @@ The project includes checks for:
 Developed as an AWS Data Engineering portfolio project.
 
 **Project:** Northstar Retail – AWS Batch Data Pipeline
+
+## Dashboard Preview
+
+![Northstar Retail Dashboard](images/dashboard.png)
